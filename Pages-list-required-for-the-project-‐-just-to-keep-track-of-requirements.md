@@ -1,0 +1,10 @@
+- homepage
+- project detail page
+- checkout page
+- **user profile page**
+- **admin dashboard**
+- **search or browse page**
+- **project submission form (for teacher)**
+- faq, terms and conditions, contact, about us, notifications/alerts(optional), privacy policy, terms of use, support/help center, legal information
+- **blog - listing and detail page**
+- **feedback and survey page**
